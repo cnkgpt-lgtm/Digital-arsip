@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Arsip Digital",
+  "description": "A modern web application to upload, search, and manage digital archives, with metadata stored in Google Sheets and files in Google Drive.",
+  "requestFramePermissions": []
+}
